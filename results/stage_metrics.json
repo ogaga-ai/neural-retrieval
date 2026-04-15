@@ -1,0 +1,19 @@
+{
+  "bm25": {
+    "mrr10": 0.6214,
+    "recall1000": 0.972,
+    "avg_latency_ms": 5.1,
+    "candidates": 1000
+  },
+  "biencoder": {
+    "mrr10": 0.6449,
+    "recall100": 0.964,
+    "avg_latency_ms": 18.5,
+    "candidates": 100
+  },
+  "crossencoder": {
+    "mrr10": 0.8251,
+    "avg_latency_ms": 4585.58,
+    "candidates": 10
+  }
+}

@@ -1,0 +1,4 @@
+stage,mrr10,recall,recall_k,avg_latency_ms,candidates_out
+BM25 (Stage 1),0.6214,0.972,1000,5.1,1000
+Bi-Encoder (Stage 2),0.6449,0.964,100,18.5,100
+Cross-Encoder (Stage 3),0.8251,0.962,10,4585.58,10
